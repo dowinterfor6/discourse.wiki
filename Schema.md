@@ -47,9 +47,11 @@
 |---|:-:|---|
 |id|integer|not null, primary key|
 |message|string|not null|
+|sender_id|integer|not null|
 |created_at|datetime|not null|
 |updated_at|datetime|not null|  
  
+* `sender_id` refers to `users`
 * `message` must exist for a private message
 
 ## User-Channel Join Table
