@@ -1,49 +1,60 @@
-`
+```js
 {
   entities: {
-    chirps: {
+    users: {
       1: {
         id: 1,
-        body: "bluebirds like blueberries",
-        authorId: 11,
+        username: "dowinterfor6",
+        profile_picture_url: "https://google.com/whatever.png",
+        servers: [11, 25]
       },
       2: {
         id: 2,
-        body: "bluebirds also like blue potatoes",
-        authorId: 25,
+        username: "someuser",
+        profile_picture_url: "https://yahoo.com/whatever.png",
+        servers: [11, 25]
       },
       3: {
         id: 3,
-        body: "bluebirds are more like fruit",
-        authorId: 11,
+        username: "anotherdude",
+        message_sent: 1
       }
     },
-    users: {
+    servers: {
       11: {
         id: 11,
-        username: "blue_macaw",
-        authoredChirpIds: [1, 3],        
+        name: "Elder Memes Online",
+        owner_id: 1,        
+        channels: [1,2,3],
       },
       25: {
         id: 25,
-        username: "blue_toucan",
-        authoredChirpIds: [2],
-        imgUrl: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+        name: "Nova Invicta",
+        owner_id: 2,        
+        channels: [4,5,6],
+        icon_url: "https://facebook.com/lol.png"
       }
     },
-    chirpLikes: {
-      10: {
-        likerId: 11,
-        chirpId: 1,
+    channels: {
+      1: {
+        name: "general",
+        server_id: 11,
       },
-      11: {
-        likerId: 25,
-        chirpId: 1,
+      2: {
+        name: "trash-talk-101",
+        server_id: 11,
+        description: "less trash more talk"
       },
-      12: {
-        likerId: 25,
-        chirpId: 3,
+      5: {
+        name: "general",
+        server_id: 25,
       },
+    },
+    messages: {
+      1: {
+         message: "time to sleep",
+         user: [1,2]
+      }
     }
   },
   ui: {
@@ -51,7 +62,6 @@
   },
   errors: {
     login: ["Incorrect username/password combination"],
-    chirpForm: ["Chirp body cannot be blank"],
   },
   session: { currentUserId: 25 }
 }
