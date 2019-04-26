@@ -21,7 +21,6 @@
 |id|integer|not null, primary key|
 |name|string|not null, indexed|
 |owner_id|integer|not null, foreign key|
-|description|string||
 |icon_url|string||
 |created_at|datetime|not null|
 |updated_at|datetime|not null|  
