@@ -1,68 +1,79 @@
 ```js
+Logged in:
 {
   entities: {
     users: {
       1: {
         id: 1,
         username: "dowinterfor6",
-        profile_picture_url: "https://google.com/whatever.png",
-        servers: [11, 25]
-      },
-      2: {
-        id: 2,
-        username: "someuser",
-        profile_picture_url: "https://yahoo.com/whatever.png",
-        servers: [11, 25]
-      },
-      3: {
-        id: 3,
-        username: "anotherdude",
-        message_sent: 1
+        profile_picture_url: "https://google.com"
       }
     },
     servers: {
-      11: {
-        id: 11,
-        name: "Elder Memes Online",
-        owner_id: 1,        
-        channels: [1,2,3],
-      },
-      25: {
-        id: 25,
-        name: "Nova Invicta",
-        owner_id: 2,        
-        channels: [4,5,6],
-        icon_url: "https://facebook.com/lol.png"
-      }
-    },
-    channels: {
       1: {
-        name: "general",
-        server_id: 11,
+        id: 1,
+        name: "Elder Memes Online"
       },
       2: {
-        name: "trash-talk-101",
-        server_id: 11,
-        description: "less trash more talk"
-      },
-      5: {
-        name: "general",
-        server_id: 25,
-      },
+        id: 2,
+        name: "Nova Invicta"
+      }
     },
     messages: {
       1: {
-         message: "time to sleep",
-         user: [1,2]
+        id: 1,
+        message: "dude you suck"
+      },
+      2: {
+        id: 2,
+        message: "want to play league tonight?"
+      }
+    }
+  },
+  ui {
+    homepage: true
+  }
+}
+
+In a particular discord (server)
+{
+  entities: {
+    users: {
+      1: {
+        id: 1,
+        username: dowinterfor6
+      }
+    },
+    servers: {
+      1: {
+        id: 1,
+        name: "Elder Memes Online"
+      },
+      2: {
+        id: 2,
+        name: "Nova Invicta"
+      }
+    },
+    channel: {
+      1: {
+        id: 1,
+        name: "assembly-general"
+      },
+      2: {
+        id: 2,
+        name: "generally-not-eso"
+      },
+      3: {
+        id: 3,
+        name: "general-memes"
       }
     }
   },
   ui: {
-    loading: true/false
+    homepage: false
   },
   errors: {
-    login: ["Incorrect username/password combination"],
-  },
-  session: { currentUserId: 25 }
+    channel-name: ["Channel name already exists"]
+  }
 }
 `
