@@ -2,7 +2,7 @@ Welcome to the discord-clone wiki!
 # Discord Clone Design Documentation
 [Official Discord site](https://discordapp.com/)
 
-[Live Demo! soon(tm)](https://github.com/dowinterfor6/discord-clone/wiki/)
+[Live Demo!](https://discord-clone.herokuapp.com/#/)
 * [Backend routes](https://github.com/dowinterfor6/discord-clone/wiki/Backend-routes)
 * [Frontend Routes](https://github.com/dowinterfor6/discord-clone/wiki/Frontend-routes)
 * [MVP List](https://github.com/dowinterfor6/discord-clone/wiki/MVP-list)
