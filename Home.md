@@ -1,5 +1,5 @@
-Welcome to the discord-clone wiki!
-# Discord Clone Design Documentation
+Welcome to the Discourse wiki!
+# Discourse Design Documentation
 [Official Discord site](https://discordapp.com/)
 
 [Live Demo!](https://discord-clone.herokuapp.com/#/)
